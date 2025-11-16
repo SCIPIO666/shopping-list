@@ -1,0 +1,129 @@
+*{
+   padding: 0; 
+   margin: 0;
+   box-sizing: border-box;
+
+}
+body{
+    background-image: linear-gradient(90deg,black, grey);
+    color: green;
+    font-weight: bold;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 1rem;
+    display: flex;
+ 
+}
+
+form{
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50vw;
+    padding: 1rem;
+    margin: 2rem 20% 1rem ;
+    background-color: yellow;
+   min-height: 50vh;
+   max-height: 80vh;
+      flex-direction: row;
+      flex-wrap: wrap;
+      box-shadow: 5px 10px rgba(0, 0, 0,0.1);
+      transition: transform .5s ease-in;
+    overflow-y: scroll;
+      border-radius: .5em;
+}
+
+form:hover{
+transform: scale(1.2);
+}
+h1{
+}
+.children{
+    margin: 5px;
+    padding: 10px;
+    align-items: center;
+    justify-content: center;
+    flex: 1 1 80%;
+    position: relative;
+}
+#input{
+    display: flex;
+ gap: .5em;
+ position: sticky;
+
+}
+#input label,
+#input .text{
+padding: 5px;
+}
+small{
+    color: red;
+}
+.button,.deleteBtn{
+    padding: 5px;
+    margin: 2px;
+    border-radius: 50%;
+    color: yellow;
+    background-color: green;
+    border:  1px solid white;
+    height: 27px;
+     width:27px;
+    font-size: 1rem;
+   position: absolute;
+    box-shadow: 1px 1px 2px rgba(0, 0, 0,0.1);
+    transition: transform .2s ease-in-out,
+     box-shadow .3s  ease-in-out,
+     color 2s ease-in-out;
+     top: 0;
+     right: 0;
+}
+.button:hover, .button:focus,.deleteBtn:focus,.deleteBtn:hover{
+    transform: scale(0.8);
+    background-color: white;
+     box-shadow: 1px 1px 2px rgba(2, 95, 2, 0.5);
+     color: green;
+    
+}
+
+#button{
+  position: absolute;
+  top: 8px;
+  right: 15%;
+}
+.shopping-list{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: start;
+    flex: 1 1 50%;
+    padding: 20px;
+    margin: 0 auto;
+
+
+
+}
+
+.shopping-list li{
+   width: 90%;
+    padding: 0;
+    margin: 5px;
+    font-weight: 300;
+    color: black;
+    font-size: 1.2em;
+    position: relative;
+    transition: all .4s ease-in-out;
+}
+.shopping-list li:hover{
+    border: 2px solid green;
+    background-color: palegreen;
+    border-radius: .5em;
+   margin: 10px;
+    padding: 10px;
+    box-shadow: 1px 1px 1.5px rgba(2, 95, 2, 0.5);
+    transform: scale(1.1);
+}
+small{
+    margin: 0;
+    padding: 0;
+    }
